@@ -23,7 +23,7 @@ Junior SOC Analyst. Uczę się, dokumentuję, wrzucam to, co działa.
 
 | Projekt | Narzędzia | Link |
 |---------|-----------|------|
-| wkrótce | | |
+| Seria nieudanych logowań Windows (4625 → 4624) | Event Viewer, PowerShell | [raport](03-log-analysis/windows-brute-force-4625/) |
 
 ## Stack
 
